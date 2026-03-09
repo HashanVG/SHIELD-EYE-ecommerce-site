@@ -1,0 +1,1 @@
+http://localhost:5173/admin/products This allows you to access the admin dashboard.. You can add, delete and update products.... That is, here we have used a separate email for the admin and a separate email for the customer.

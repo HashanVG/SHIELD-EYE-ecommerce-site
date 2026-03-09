@@ -1,0 +1,45 @@
+package com.example.demo;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@CrossOrigin(origins = "http://localhost:3000") // Allow your React/Frontend to access this
+@RequestMapping("/products")
+public class ProductController {
+
+    @Autowired
+    private ProductService service;
+
+    // 1. POST: Add a new product
+    @PostMapping("/add")
+    public Product addProduct(@RequestBody Product product) {
+        return service.saveProduct(product);
+    }
+
+    // 2. GET: Get all products (Frames, Sunglasses, etc.)
+    @GetMapping("/all")
+    public List<Product> findAllProducts() {
+        return service.getAllProducts();
+    }
+
+    // 3. GET: Get a specific product by ID
+    @GetMapping("/{id}")
+    public Product findProductById(@PathVariable Long id) {
+        return service.getProductById(id);
+    }
+
+    // 4. PUT: Update a product
+    @PutMapping("/update")
+    public Product updateProduct(@RequestBody Product product) {
+        return service.updateProduct(product);
+    }
+
+    // 5. DELETE: Remove a product
+    @DeleteMapping("/delete/{id}")
+    public String deleteProduct(@PathVariable Long id) {
+        return service.deleteProduct(id);
+    }
+}

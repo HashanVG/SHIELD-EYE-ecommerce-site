@@ -1,0 +1,4 @@
+/* CSS reset/cleanup */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

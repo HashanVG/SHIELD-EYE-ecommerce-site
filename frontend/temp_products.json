@@ -1,0 +1,249 @@
+[
+  {
+    "name": "Classic Round Gold",
+    "description": "The Classic Round Gold frame features a timeless circular design finished in a warm gold tone. Lightweight, durable, and effortlessly stylish, it adds a refined touch to both casual and formal looks.",
+    "price": 8999,
+    "stock": 9,
+    "imageUrl": "/assets/frame1.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:31:23",
+    "id": 4
+  },
+  {
+    "name": "Bold Black Square",
+    "description": "Bold Black Square features a strong square silhouette with a sleek black finish for a confident, modern look. Designed for durability and all-day comfort, this frame adds sharp definition to your style and suits both casual and professional wear.",
+    "price": 7999,
+    "stock": 6,
+    "imageUrl": "/assets/frame2.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:34:00",
+    "id": 5
+  },
+  {
+    "name": "Modern Thin Round",
+    "description": "example",
+    "price": 8999,
+    "stock": 4,
+    "imageUrl": "/assets/frame3.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:34:59",
+    "id": 6
+  },
+  {
+    "name": "Tortoise Shell Vintage",
+    "description": "example",
+    "price": 9999,
+    "stock": 6,
+    "imageUrl": "/assets/frame4.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:36:06",
+    "id": 7
+  },
+  {
+    "name": "Sleek Gunmetal Rect",
+    "description": "example",
+    "price": 6999,
+    "stock": 11,
+    "imageUrl": "/assets/frame5.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:39:00",
+    "id": 8
+  },
+  {
+    "name": "Vibrant Orange Round",
+    "description": "example",
+    "price": 7999,
+    "stock": 10,
+    "imageUrl": "/assets/frame6.jpg",
+    "category": {
+      "name": "Frames",
+      "id": 1
+    },
+    "createdAt": "2026-01-23T22:39:46",
+    "id": 9
+  },
+  {
+    "name": "Daily Comfort Aqua",
+    "description": "Premium daily disposable contact lenses for maximum comfort.",
+    "price": 4500,
+    "stock": 100,
+    "imageUrl": "/contact-lenses/2a0af94e26f37c4d30d6a741cf796c76.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:32:59",
+    "id": 10
+  },
+  {
+    "name": "FreshLook ColorBlends",
+    "description": "Vibrant colored contact lenses to enhance your look.",
+    "price": 4800,
+    "stock": 50,
+    "imageUrl": "/contact-lenses/4f32dbef3f8d27dd15b96607277231fd.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:41:06",
+    "id": 11
+  },
+  {
+    "name": "Air Optix HydraGlyde",
+    "description": "HydraGlyde Moisture Matrix for long-lasting comfort.",
+    "price": 4500,
+    "stock": 75,
+    "imageUrl": "/contact-lenses/b1134db7911a0dab80b57c7f1ff66234.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:41:06",
+    "id": 12
+  },
+  {
+    "name": "Acuvue Oasys Astigmatism",
+    "description": "example",
+    "price": 4500,
+    "stock": 22,
+    "imageUrl": "/contact-lenses/babeeb60090872120bb3574cc60e2d39.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:46:31",
+    "id": 13
+  },
+  {
+    "name": "Biofinity Multifocal",
+    "description": "example2",
+    "price": 4500,
+    "stock": 30,
+    "imageUrl": "/contact-lenses/ed31f5014053b8f52776c675ff2d8916.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:49:36",
+    "id": 14
+  },
+  {
+    "name": "Dailies Total1",
+    "description": "example3",
+    "price": 4500,
+    "stock": 17,
+    "imageUrl": "/contact-lenses/f6ee3231b9caa9bb77c2f6bd4386e947.jpg",
+    "category": {
+      "name": "Contact Lenses",
+      "id": 3
+    },
+    "createdAt": "2026-01-24T00:52:01",
+    "id": 15
+  },
+  {
+    "name": "Polarized Aviator Classic",
+    "description": "Timeless aviator style with polarized lenses for superior glare reduction.",
+    "price": 8500,
+    "stock": 40,
+    "imageUrl": "/sun-glasses/478e8c6ccf2364278fd132745fe96a94.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T00:56:44",
+    "id": 16
+  },
+  {
+    "name": "Retro Square Wayfarer",
+    "description": "Classic wayfarer design with modern UV protection.",
+    "price": 7200,
+    "stock": 60,
+    "imageUrl": "/sun-glasses/9fb7d23373620fe631671e956ad70f85.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T00:56:44",
+    "id": 17
+  },
+  {
+    "name": "Sport Performance Shield",
+    "description": "Wide field of view and secure fit for high-intensity activities.",
+    "price": 9500,
+    "stock": 30,
+    "imageUrl": "/sun-glasses/a5106baa85165132c44ad31269cdc1a7.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T00:56:44",
+    "id": 18
+  },
+  {
+    "name": "Urban Chic Round",
+    "description": "Trendy round frames perfect for a festival look.",
+    "price": 6800,
+    "stock": 45,
+    "imageUrl": "/sun-glasses/b5770c59a302364f9906369fc0e36cd8.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T01:02:38",
+    "id": 19
+  },
+  {
+    "name": "Vintage Cat Eye",
+    "description": "Bold cat-eye silhouette for a statement vintage vibe.",
+    "price": 7900,
+    "stock": 25,
+    "imageUrl": "/sun-glasses/e485e91974817f1ef02299e1cbe0d3a6.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T01:02:38",
+    "id": 20
+  },
+  {
+    "name": "Modern Geometric",
+    "description": "Sharp geometric angles for the contemporary fashionista.",
+    "price": 8200,
+    "stock": 35,
+    "imageUrl": "/sun-glasses/f4b988edfe12a5792aba609f47966747.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-01-24T01:02:38",
+    "id": 21
+  },
+  {
+    "name": "cccxcxc",
+    "description": "dcscc",
+    "price": 32323,
+    "stock": 45,
+    "imageUrl": "/sun-glasses/abc.jpg",
+    "category": {
+      "name": "Sun Glasses",
+      "id": 4
+    },
+    "createdAt": "2026-03-09T22:29:52",
+    "id": 24
+  }
+]
